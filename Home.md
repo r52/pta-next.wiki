@@ -62,6 +62,7 @@
 - ![#b83dba](https://placehold.it/15/b83dba/000000?text=+) Elapsed time since the trade message
 - ![#00a8f3](https://placehold.it/15/00a8f3/000000?text=+) Preset replies
   - Change these in the settings under the `Trade UI` tab
+  - Certain variables are supported in these replies. See [Macro Variables](https://github.com/r52/pta-next/wiki/Macro-Variables) for more details.
   ![](https://i.imgur.com/CUK90hF.png)
 - ![#fdeca6](https://placehold.it/15/fdeca6/000000?text=+) Incoming/Outgoing trade, price, and currency of the trade
   - Green left arrow = incoming trade
