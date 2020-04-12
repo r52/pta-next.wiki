@@ -53,6 +53,7 @@
 ***
 
 ![](https://i.imgur.com/kloGp2R.png)
+- Window is resizable
 - ![#fff200](https://placehold.it/15/fff200/000000?text=+) Name of the item
 - ![#ff7f27](https://placehold.it/15/ff7f27/000000?text=+) Player name of the trade request
 - ![#0ed145](https://placehold.it/15/0ed145/000000?text=+) (For incoming trades only) Name of the tab and location of the item in the tab
