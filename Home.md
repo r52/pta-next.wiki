@@ -10,9 +10,10 @@
 
 ## Trade UI
 ![](https://i.imgur.com/JUPfIXd.png)
-- [MercuryTrade](https://github.com/Exslims/MercuryTrade) style trade notification UI (default: disabled)
+- [MercuryTrade](https://github.com/Exslims/MercuryTrade) style trade notification UI
+  - `Disabled` by default
 - `Client.txt` path must be set under the `Client` tab in the settings in order for the Trade UI to work
-- Change the `Enable Trade UI` setting in settings under the `Trade UI` tab to enable/disable
+- Change the `Enable Trade UI` option under the `Trade UI` tab to enable/disable the  feature.
 
 ### Trade Bar
 
