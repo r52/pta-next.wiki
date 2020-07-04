@@ -27,7 +27,7 @@
 ![](https://i.imgur.com/vmIwems.png)
 - Brings up a test trade notification
 - Reposition the notification to your liking. Its position will be saved.
-- Multiple notifications will either stack on top or below each other. Use the setting `Trade Notification Stack Direction` to set the preferred direction.
+- Multiple notifications will appear as tabs on the name bar.
 
 ***
 
