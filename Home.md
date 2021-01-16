@@ -31,15 +31,6 @@
 
 ***
 
-![](https://i.imgur.com/fnHg4kJ.png)
-- Brings up Stash Highlight setup
-- Enable the `Stash highlighting` option in the settings under the `Trade UI` tab to enable stash highlighting
-- Resize and align the grid with your stash tab
-- Click `Setup Stash Highlighting` again to dismiss
-![](https://i.imgur.com/xRAodon.png)
-
-***
-
 ![](https://i.imgur.com/5nnVRh0.png)
 - Brings up a popup showing you the recent trade notification history
 - Historical trade notifications can be deleted or restored
@@ -59,8 +50,7 @@
 - ![#ff7f27](https://placehold.it/15/ff7f27/000000?text=+) Player name of the trade request
 - ![#0ed145](https://placehold.it/15/0ed145/000000?text=+) (For incoming trades only) Name of the tab and location of the item in the tab
   - Mouse over this area to highlight the stash cell
-  - `Stash highlighting` option in the settings under the `Trade UI` tab must be enabled for this to work
-  - Use the `Setup Stash Highlighting` button on the Trade Bar to setup your stash alignment
+  - `Stash Highlighting` option in the settings under the `Trade UI` tab must be enabled for this to work
 - ![#b83dba](https://placehold.it/15/b83dba/000000?text=+) Elapsed time since the trade message
 - ![#00a8f3](https://placehold.it/15/00a8f3/000000?text=+) Preset replies
   - Change these in the settings under the `Trade UI` tab
